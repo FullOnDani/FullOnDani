@@ -1,7 +1,6 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Oluwatunmibi%20Daniel&fontSize=48&animation=fadeIn&fontColor=fff&desc=Aspiring%20AI%20Engineer%20from%20Nigeria&descAlign=65" alt="Oluwatunmibi Daniel" />
 </div>
-
 ---
 
 ### 🚀 About Me & Learning Journey
@@ -9,7 +8,7 @@
 👋 Hey there! I'm Oluwatunmibi Daniel, an aspiring **AI Engineer** based in Nigeria, passionately building my skills in the world of modern tech.
 
 - 🌱 I’m currently focused on mastering **Python** (for ML), **React.js**, and diving deep into **Machine Learning** concepts.
-- 💻 See my latest projects and coding explorations on my portfolio: **[tkprobix.netlify.app](https://tkprobix.netlify.app)**
+- 💻 See my latest work and coding explorations on my portfolio: **[tkprobix.netlify.app](https://tkprobix.netlify.app)**
 - 📧 Let's connect! You can reach me directly at: **danitunmibi@gmail.com**
 
 ---
@@ -30,7 +29,17 @@ I love working across the stack, with a focus on powerful tools for both develop
 
 ---
 
-### 📈 My GitHub Activity
+### 🌟 Featured Repositories
+
+I’m currently focused on these projects. Take a look!
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=fullondani&repo=learningpython&theme=dracula" />
+</p>
+
+---
+
+### 📊 My GitHub Activity
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=fullondani&show_icons=true&locale=en&hide_title=true&count_private=true&theme=dracula&line_height=25" alt="Oluwatunmibi Daniel's GitHub Stats" height="180px"/>
